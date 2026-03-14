@@ -41,10 +41,10 @@ collide_with_areas = true
 [node name="GPUParticles2D" type="GPUParticles2D" parent="."]
 emitting = false
 amount = 4
-process_material = SubResource("ParticleProcessMaterial_r3rng")
 texture = ExtResource("3_3fav2")
 lifetime = 0.5
 one_shot = true
 speed_scale = 2.0
+process_material = SubResource("ParticleProcessMaterial_r3rng")
 
 [connection signal="finished" from="GPUParticles2D" to="." method="_on_gpu_particles_2d_finished"]

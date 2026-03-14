@@ -8,11 +8,16 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="M11"
+config/tags=PackedStringArray("mygame")
 run/main_scene="res://Scenes/main.tscn"
-config/features=PackedStringArray("4.4", "Forward Plus")
+config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://mario1_1.png"
 
 [autoload]
@@ -75,6 +80,10 @@ up={
 , null, Object(InputEventJoypadMotion,"resource_local_to_scene":false,"resource_name":"","device":-1,"axis":1,"axis_value":-1.0,"script":null)
 ]
 }
+
+[internationalization]
+
+locale/locale_filter_mode=1
 
 [layer_names]
 

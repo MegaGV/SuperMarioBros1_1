@@ -3,3 +3,7 @@
 *.exe
 *.apk
 *.apk.*
+
+# software workspace
+.idea
+.vscode
