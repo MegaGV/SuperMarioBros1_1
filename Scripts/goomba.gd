@@ -4,8 +4,8 @@ class_name Goomba
 
 # 栗宝宝
 
-const GOOMBA_FLAT_COLLISION_SHAPE = preload("res://Resource/CollisionShapes/koopa_shell_collision_shape.tres")
-const GOOMBA_NORMAL_COLLISION_SHAPE = preload("res://Resource/CollisionShapes/koopa_normal_collision_shape.tres")
+const GOOMBA_FLAT_COLLISION_SHAPE = preload("res://Resource/CollisionShapes/goomba_flat_collision_shape.tres")
+const GOOMBA_NORMAL_COLLISION_SHAPE = preload("res://Resource/CollisionShapes/goomba_normal_collision_shape.tres")
 
 func _physics_process(delta):
     basic_move(delta)

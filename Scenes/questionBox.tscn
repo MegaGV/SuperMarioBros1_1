@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://42hfyajguclg"]
+[gd_scene format=3 uid="uid://42hfyajguclg"]
 
 [ext_resource type="Script" uid="uid://dut6bju4cuaty" path="res://Scripts/questionBox.gd" id="1_v3fgb"]
 [ext_resource type="Texture2D" uid="uid://b7dvfm577pr1o" path="res://Assets/sprites/tileset1.png" id="2_fhyth"]
@@ -60,20 +60,20 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s8wqc"]
 size = Vector2(16, 16)
 
-[node name="QuestionBox" type="StaticBody2D"]
+[node name="QuestionBox" type="StaticBody2D" unique_id=1304593889]
 z_index = 1
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_v3fgb")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=703686824]
 sprite_frames = SubResource("SpriteFrames_dd137")
 autoplay = "default"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1178362135]
 shape = SubResource("RectangleShape2D_s8wqc")
 
-[node name="RayCast2D" type="RayCast2D" parent="."]
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1734721131]
 scale = Vector2(2.5, 1)
 target_position = Vector2(0, -24)
 collision_mask = 4

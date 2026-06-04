@@ -41,4 +41,5 @@ func audioInit(stream: AudioStream) -> AudioStreamPlayer:
 
 func coinRepeat():
     var coinR = audioInit(preload("res://Assets/sound/sfx/COIN.mp3"))
+    coinR.finished.connect(coinR.queue_free)
     coinR.play(0.5)

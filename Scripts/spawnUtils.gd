@@ -42,7 +42,7 @@ func spawn_coin(spawnPosition: Vector2):
 # @player_mode      : 玩家大小
 func spawn_level_up(spawnPosition: Vector2, player_mode: Player.PlayerMode):
     var spawner = LEVEL_UP_SCENE.instantiate()
-    if !player_mode == Player.PlayerMode.SMALL:
+    if player_mode != Player.PlayerMode.SMALL:
         spawner.type = LevelUp.LEVELUP_TYPE.FLOWER
     spawner.position = spawnPosition
     get_tree().root.add_child(spawner)
